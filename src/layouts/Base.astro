@@ -25,7 +25,11 @@ const ogImage = Astro.site ? new URL('/img/og.jpg', Astro.site).href : '/img/og.
   <meta property="og:image" content={ogImage}>
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#F6EFE2">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Casa Bloom">
+  <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Casa Bloom', alternateName: 'Casa Bloom City Garden', url: 'https://casabloom.ch/' })} />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
