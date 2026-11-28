@@ -38,6 +38,7 @@ import { site, intro, flowers, workshops, garden } from '../data/content';
       <div>
         <div class="eyebrow">{flowers.eyebrow}</div>
         <h2 set:html={flowers.title} />
+        {flowers.status && <div class="season-note">{flowers.status}</div>}
       </div>
       <p>{flowers.text}</p>
     </div>
