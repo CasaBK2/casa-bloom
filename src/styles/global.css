@@ -232,6 +232,7 @@ h2 em,.intro__lead em,.accent{font-family:inherit}
 @media (max-width:640px){
   .cards{display:grid;grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1 * var(--gut)) calc(-1 * var(--gutr));padding-inline:var(--gut) var(--gutr);scrollbar-width:none}
   .cards::-webkit-scrollbar{display:none}
+  .cards{scroll-padding-inline:var(--gut) var(--gutr)}
   .card{scroll-snap-align:start}
 }
 .band--shop .shop-soon{grid-template-columns:minmax(0,1fr);max-width:min(560px,55%);border-top:0;padding-top:0;gap:20px}
